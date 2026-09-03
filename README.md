@@ -1,12 +1,12 @@
 <div align="center">
-  <i>"Hopeless is my life-force,</i><br>
-  <i>I bask in all that is tragic"</i>
+  <i>"This is it, I'm yours now,</i><br>
+  <i>And you're mine."</i>
   <br>
 ✦
 </div>
     <br>
 <div align="center">
-  <a href="https://open.spotify.com/track/6a5EAvqxCySEtHuKuG5Map?si=5d72f5c257074818"><img width="37%" src="https://i.imgur.com/QijtO8B.jpeg" align="center"/></a><br>
+  <a href="https://open.spotify.com/track/3tCtJKWy7WR2IoYsErlF1q?si=7c114d3a959842ab"><img width="37%" src="https://i.imgur.com/QijtO8B.jpeg" align="center"/></a><br>
 </div>
 <h3 align="center">Alexs</h3>
 <h4 align="center">19, he/him, esp/eng </h4>
