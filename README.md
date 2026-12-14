@@ -9,7 +9,7 @@
   <a href="https://open.spotify.com/track/3tCtJKWy7WR2IoYsErlF1q?si=7c114d3a959842ab"><img width="37%" src="https://i.imgur.com/QijtO8B.jpeg" align="center"/></a><br>
 </div>
 <h3 align="center">Alexs</h3>
-<h4 align="center">19, he/him, esp/eng </h4>
+<h4 align="center">20, he/him, esp/eng </h4>
 <div align="center">
   <p>
     I like to play and draw :)<br>
